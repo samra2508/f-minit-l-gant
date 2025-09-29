@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نموذج طلب - Elegant Femininity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h2>نموذج تسجيل طلب</h2>
+    <p>موقع البيع: Elegant Femininity — سجّل طلب الزبون هنا</p>
+
+    <form id="orderForm">
+      <label>اسم الزبون</label>
+      <input type="text" name="name" required>
+
+      <label>هاتف</label>
+      <input type="text" name="phone" required>
+
+      <label>عنوان الشحن</label>
+      <input type="text" name="address" required>
+
+      <label>الموديل / الرمز</label>
+      <input type="text" name="modelCode" placeholder="مثال: EFG-1023" required>
+
+      <label>المقاس</label>
+      <select name="size" required>
+        <option value="">اختر المقاس</option>
+        <option value="38">38</option>
+        <option value="40">40</option>
+        <option value="42">42</option>
+        <option value="44">44</option>
+      </select>
+
+      <label>ملاحظات</label>
+      <textarea name="notes" rows="3"></textarea>
+
+      <button type="submit">أرسل الطلب</button>
+    </form>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
